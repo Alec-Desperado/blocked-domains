@@ -24,7 +24,9 @@ adv.ya.ru
 ad.yadro.ru
 aif.yadro.ru
 counter.yadro.ru
+upstats.yadro.ru
 yads.tech
+count.yandeg.ru
 yandex.boo
 yandex.co
 yandex.day
@@ -98,8 +100,6 @@ log.api-maps.yandex.ru
 appmetrica.yandex.com
 appmetrica.yandex.net
 appmetrica.yandex.ru
-impression.appmetrica.yandex.com
-redirect.appmetrica.yandex.com
 appmetrika.yandex.com
 appmetrika.yandex.ru
 autofill.yandex.ru
@@ -132,6 +132,7 @@ safe.dot.dns.yandex.net
 dr.yandex.net
 dr2.yandex.net
 external-promo-metrics.yandex.net
+extmaps-analytics.yandex.net
 extmaps-api.yandex.net
 informer.yandex.ru
 ipv4.internet.yandex.net

@@ -9,6 +9,7 @@ advertising-api-eu.amazon.com
 affiliate-program.amazon.com
 alexa.amazon.com
 amazon-adsystem.com
+amazon-adsystem.com
 amazonadvertising.com
 amazonaffiliates.com
 rum.af-south-1.amazonaws.com
@@ -613,6 +614,7 @@ apiproxy-logging-s1-fda6d13c2f6a9750.elb.us-west-2.amazonaws.com
 apiproxy-logging-s2-0b45f5f991947a1f.elb.us-west-2.amazonaws.com
 apiproxy-logging-s3-2f6e65ada0fecdc5.elb.us-west-2.amazonaws.com
 apiproxy-logging-s4-a123fa8d414246ea.elb.us-west-2.amazonaws.com
+kinesis.us-west-2.amazonaws.com
 rum.us-west-2.amazonaws.com
 414259695207-crash-report-service-crashes.s3.us-west-2.amazonaws.com
 ads-prod-narrowcasting.s3.us-west-2.amazonaws.com
@@ -628,5 +630,6 @@ d1uw69x4c2zrim.cloudfront.net
 d2dc2sk4vkh2xn.cloudfront.net
 d31nb97nd8ha11.cloudfront.net
 s3-ap-southeast-1-amazonaws.com
+serving-sys.com
 serving-sys.com
 ads.twitch.tv
